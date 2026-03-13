@@ -1,0 +1,29 @@
+SETUP DO PROJETO REDACAO-AI
+
+1️⃣ Instalar Python 3.11
+https://www.python.org/downloads/
+
+2️⃣ Instalar Tesseract OCR
+https://github.com/UB-Mannheim/tesseract/wiki
+
+Após instalar, confirmar caminho:
+C:\Program Files\Tesseract-OCR\tesseract.exe
+
+3️⃣ Abrir terminal na pasta do projeto
+
+4️⃣ Criar ambiente virtual
+
+python -m venv venv
+
+5️⃣ Ativar ambiente virtual
+
+Windows:
+venv\Scripts\activate
+
+6️⃣ Instalar dependências
+
+pip install -r requirements.txt
+
+7️⃣ Rodar o projeto
+
+python main.py
